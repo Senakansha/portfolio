@@ -41,7 +41,7 @@ function App() {
 
       <section id="about" className="about wrap" aria-labelledby="about-title">
         <figure className="portrait film-reveal">
-          <img src="/portrait-cutout.png" width="1199" height="1312" alt="Akansha Sen wearing glasses and a black blazer" loading="lazy" decoding="async"/>
+          <img src={import.meta.env.BASE_URL + 'portrait-cutout.png'} width="1199" height="1312" alt="Akansha Sen wearing glasses and a black blazer" loading="lazy" decoding="async"/>
         </figure>
         <div className="film-reveal">
           <h2 id="about-title">About Me</h2>
